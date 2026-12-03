@@ -1625,7 +1625,7 @@ html.light body::after { opacity: 0.05; }
 /* ─── Casos para clientes ───────────────────────────── */
 .cases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.75rem; }
 @media (max-width: 768px) { .cases-grid { grid-template-columns: 1fr; } }
-@media (min-width: 769px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1025px) { .projects-grid { grid-template-columns: repeat(3, 1fr); } }
 
 /* ─── Casos y método ────────────────────────────────────── */
 .case-steps { margin: 0; }
