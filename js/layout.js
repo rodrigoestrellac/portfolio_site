@@ -19,6 +19,9 @@
   if (theme === 'light') root.classList.add('light');
 
   // Language
+  // ?lang=en permite compartir el sitio en un idioma
+  var urlLang = new URLSearchParams(location.search).get('lang');
+  if (urlLang === 'es' || urlLang === 'en') localStorage.setItem('portfolio-lang', urlLang);
   var lang = localStorage.getItem('portfolio-lang') || 'es';
   root.classList.add('lang-' + lang);
   root.setAttribute('lang', lang);
@@ -95,13 +98,14 @@ var SITE_FOOTER_HTML = [
   '<div class="footer-inner">',
   '  <div class="footer-brand">',
   '    <span class="footer-name">Rodrigo Estrella</span>',
-  '    <span class="footer-tag"><span data-lang-es>Data Scientist · Desarrollador · Artista Algorítmico</span><span data-lang-en>Data Scientist · Developer · Algorithmic Artist</span></span>',
+  '    <span class="footer-tag"><span data-lang-es>Productos de datos e IA · Arte algorítmico</span><span data-lang-en>Data &amp; AI products · Algorithmic art</span></span>',
   '  </div>',
   '  <nav class="footer-links" aria-label="Footer">',
   '    <a href="./#proyectos"><span data-lang-es>Proyectos</span><span data-lang-en>Projects</span></a>',
   '    <a href="./#servicios"><span data-lang-es>Servicios</span><span data-lang-en>Services</span></a>',
   '    <a href="about.html">CV</a>',
   '    <a href="generativeArt.html"><span data-lang-es>Arte</span><span data-lang-en>Art</span></a>',
+  '    <a href="https://faroretail.com.ar" target="_blank" rel="noopener">Faro&nbsp;Retail&nbsp;↗</a>',
   '    <a href="https://web.fulbito.futbol" target="_blank" rel="noopener">Fulbito&nbsp;↗</a>',
   '    <a href="https://rodriguinstudio.com.ar/" target="_blank" rel="noopener">Rodriguin&nbsp;Studio&nbsp;↗</a>',
   '  </nav>',

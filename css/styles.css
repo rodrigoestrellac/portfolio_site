@@ -5,8 +5,6 @@
    Theme: dark default on :root · light via <html class="light">
    ============================================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Righteous&family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
-
 /* ─── CSS Variables ─────────────────────────────────────── */
 :root {
   color-scheme: dark;
@@ -1623,3 +1621,10 @@ html.light body::after { opacity: 0.05; }
   .tech-marquee-track { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
   .cursor-blink { animation: none; opacity: 1; }
 }
+
+/* ─── Casos para clientes ───────────────────────────── */
+.cases { margin: 4rem 0 3rem; }
+.cases-title { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--text-hi); margin: 0 0 0.75rem; }
+.cases-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; margin-top: 1.75rem; }
+@media (max-width: 768px) { .cases-grid { grid-template-columns: 1fr; } }
+@media (min-width: 769px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
